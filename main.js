@@ -238,10 +238,6 @@
     el("div", { class: "wrap" }, [
       el("p", { class: "label", text: "03 · Livrables" }),
       el("h2", { text: "Consulter les documents" }),
-      el("p", {
-        class: "prose",
-        text: "Chaque document se consulte en ligne et se télécharge dans son format d'origine.",
-      }),
       el("ul", { class: "docs" }, items),
       allUrl
         ? el("p", { class: "docs-all" }, [

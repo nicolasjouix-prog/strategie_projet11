@@ -1,18 +1,1449 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cahier de recette · TOMSEN</title><meta name="color-scheme" content="light dark">
-<link rel="stylesheet" href="../style.css"></head>
-<body>
-<div class="preview-wide">
-<header class="preview-head">
-<a class="back" href="../index.html#livrables">← Retour au projet</a>
-<h1>Cahier de recette</h1>
-<p>Exigences, cas de test détaillés (étapes et résultats attendus) et scénarios regroupés par sprint.</p>
-<div class="cta"><a class="btn" href="../documents/cahier-de-recette-p11.xlsx" download>Télécharger le fichier xlsx</a></div>
-<nav class="sheetnav" aria-label="Feuilles"><a href="#s0">Exigences</a><a href="#s1">Espace cas de tests</a><a href="#s2">Scénarios sprint 1 et 2</a><a href="#s3">Scénarios sprint 3</a><a href="#s4">Scénarios sprint 4</a><a href="#s5">Scénarios sprint 5</a><a href="#s6">Scénarios sprint 6</a></nav>
-</header>
-<section class="sheet" id="s0"><h2>Exigences</h2><div class="table-wrap"><table class="data"><thead><tr><th scope='col'>Exigence</th><th scope='col'>Nom de l&#x27;exigence</th><th scope='col'>Cas de test associé</th></tr></thead><tbody><tr><td>TOM-6</td><td>Création de comptes d&#x27;utilisateurs sécurisés</td><td>Cas de test de 1 à 13</td></tr><tr><td>TOM-7</td><td>Téléversements des pièces justificatives</td><td>Cas de test de 14 à 22</td></tr><tr><td>TOM-8</td><td>Authentification à double facteur</td><td>Cas de test de 23 à 27</td></tr><tr><td>TOM-9</td><td>Authentification biométrique</td><td>Cas de test de 28 à 32</td></tr><tr><td>TOM-10</td><td>Interconnexions bancaires</td><td>Cas de test de 33 à 37</td></tr><tr><td>TOM-11</td><td>IHM Tableau de bord</td><td>Cas de test 38</td></tr><tr><td>TOM-12</td><td>Téléchargements des relevés de compte</td><td>Cas de test 39</td></tr><tr><td>TOM-13</td><td>Interconnexions bancaires</td><td>Cas de test 40</td></tr><tr><td>TOM-14</td><td>Interconnexions bancaires</td><td>Cas de test 41</td></tr><tr><td>TOM-15</td><td>Conseiller virtuel</td><td>Cas de test 42</td></tr></tbody></table></div></section><section class="sheet" id="s1"><h2>Espace cas de tests</h2><div class="table-wrap"><table class="data"><thead><tr><th scope='col'>Numéro cas de test</th><th scope='col'>Nom du cas de test</th><th scope='col'>Étapes - Mode opératoires</th><th scope='col'>Résultat attendu</th></tr></thead><tbody><tr class="start"><td rowspan="7" class="grp">CDT1</td><td rowspan="7" class="grp">Présence du formulaire de création de compte</td><td>Accéder à la page de création de compte</td><td>La page s’affiche</td></tr><tr><td>Vérifier la présence du champ nom</td><td>Le champ nom est présent et éditable</td></tr><tr><td>Vérifier la présence du champ prénom</td><td>Le champ prénom est présent et éditable</td></tr><tr><td>Vérifier la présence du champ date de naissance</td><td>Le champ date de naissance est présent et éditable</td></tr><tr><td>Vérifier la présence du champ mot de passe</td><td>Le champ mot de passe est présent et éditable</td></tr><tr><td>Le bouton suivant est présent</td><td>Le bouton suivant est présent et cliquable</td></tr><tr><td>Vérifier la présence du lien vers la page de connexion</td><td>Le lien est présent et redirige vers la page de connexion</td></tr><tr class="start"><td rowspan="6" class="grp">CDT2</td><td rowspan="6" class="grp">Créer un compte avec une saisie conforme</td><td>Accéder à la page de création de compte</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir Shepard</td><td>Nom saisi</td></tr><tr><td>Dans le champ prénom, saisir John</td><td>Prénom saisi</td></tr><tr><td>Dans le champ date de naissance, saisir 01/01/2007</td><td>Date saisie</td></tr><tr><td>Dans le champ mot de passe, saisir MassEffect1!</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur le bouton suivant</td><td>Redirection vers la page des justificatifs</td></tr><tr class="start"><td rowspan="6" class="grp">CDT3</td><td rowspan="6" class="grp">Créer un compte avec un prénom invalide</td><td>Accéder à la page de création de compte</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir Shepard</td><td>Nom saisi</td></tr><tr><td>Dans le champ prénom, saisir 123</td><td>Prénom saisi</td></tr><tr><td>Dans le champ date de naissance, saisir 01/01/2007</td><td>Date saisie</td></tr><tr><td>Dans le champ mot de passe, saisir MassEffect1!</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur le bouton suivant</td><td>Un message d’erreur est présent et l’utilisateur reste sur la page</td></tr><tr class="start"><td rowspan="6" class="grp">CDT4</td><td rowspan="6" class="grp">Créer un compte avec un nom invalide</td><td>Accéder à la page de création de compte</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir 123</td><td>Nom saisi</td></tr><tr><td>Dans le champ prénom, saisir John</td><td>Prénom saisi</td></tr><tr><td>Dans le champ date de naissance, saisir 01/01/2007</td><td>Date saisie</td></tr><tr><td>Dans le champ mot de passe, saisir MassEffect1!</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur le bouton suivant</td><td>Un message d’erreur est présent et l’utilisateur reste sur la page</td></tr><tr class="start"><td rowspan="6" class="grp">CDT5</td><td rowspan="6" class="grp">Créer un compte avec une date invalide</td><td>Accéder à la page de création de compte</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir Shepard</td><td>Nom saisi</td></tr><tr><td>Dans le champ prénom, saisir John</td><td>Prénom saisi</td></tr><tr><td>Dans le champ date de naissance, saisir 01/01/2008</td><td>Date saisie</td></tr><tr><td>Dans le champ mot de passe, saisir MassEffect1!</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur le bouton suivant</td><td>Un message d’erreur est présent et l’utilisateur reste sur la page</td></tr><tr class="start"><td rowspan="6" class="grp">CDT6</td><td rowspan="6" class="grp">Créer un compte avec une date au mauvais format</td><td>Accéder à la page de création de compte</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir Shepard</td><td>Nom saisi</td></tr><tr><td>Dans le champ prénom, saisir John</td><td>Prénom saisi</td></tr><tr><td>Dans le champ date de naissance, saisir 01.01,2007</td><td>Date saisie</td></tr><tr><td>Dans le champ mot de passe, saisir MassEffect1!</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur le bouton suivant</td><td>Un message d’erreur est présent et l’utilisateur reste sur la page</td></tr><tr class="start"><td rowspan="6" class="grp">CDT7</td><td rowspan="6" class="grp">Créer un compte avec mdp trop court</td><td>Accéder à la page de création de compte</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir Shepard</td><td>Nom saisi</td></tr><tr><td>Dans le champ prénom, saisir John</td><td>Prénom saisi</td></tr><tr><td>Dans le champ date de naissance, saisir 01/01/2007</td><td>Date saisie</td></tr><tr><td>Dans le champ mot de passe, saisir M1!</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur le bouton suivant</td><td>Un message d’erreur est présent et l’utilisateur reste sur la page</td></tr><tr class="start"><td rowspan="6" class="grp">CDT8</td><td rowspan="6" class="grp">Créer un compte avec mdp sans caractères spéciaux</td><td>Accéder à la page de création de compte</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir Shepard</td><td>Nom saisi</td></tr><tr><td>Dans le champ prénom, saisir John</td><td>Prénom saisi</td></tr><tr><td>Dans le champ date de naissance, saisir 01/01/2007</td><td>Date saisie</td></tr><tr><td>Dans le champ mot de passe, saisir MassEffect1</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur le bouton suivant</td><td>Un message d’erreur est présent et l’utilisateur reste sur la page</td></tr><tr class="start"><td rowspan="6" class="grp">CDT9</td><td rowspan="6" class="grp">Créer un compte avec mdp sans chiffres</td><td>Accéder à la page de création de compte</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir Shepard</td><td>Nom saisi</td></tr><tr><td>Dans le champ prénom, saisir John</td><td>Prénom saisi</td></tr><tr><td>Dans le champ date de naissance, saisir 01/01/2007</td><td>Date saisie</td></tr><tr><td>Dans le champ mot de passe, saisir MassEffect!</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur le bouton suivant</td><td>Un message d’erreur est présent et l’utilisateur reste sur la page</td></tr><tr class="start"><td rowspan="6" class="grp">CDT10</td><td rowspan="6" class="grp">Créer un compte avec mdp identique à la date de naissance</td><td>Accéder à la page de création de compte</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir Shepard</td><td>Nom saisi</td></tr><tr><td>Dans le champ prénom, saisir John</td><td>Prénom saisi</td></tr><tr><td>Dans le champ date de naissance, saisir 01/01/2007</td><td>Date saisie</td></tr><tr><td>Dans le champ mot de passe, saisir 01/01/2007</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur le bouton suivant</td><td>Un message d’erreur est présent et l’utilisateur reste sur la page</td></tr><tr class="start"><td rowspan="6" class="grp">CDT11</td><td rowspan="6" class="grp">Créer un compte avec un nom de 51 caractères (cas limite)</td><td>Accéder à la page de création de compte</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir SheparddddSheparddddSheparddddSheparddddSheparddddd</td><td>Nom saisi</td></tr><tr><td>Dans le champ prénom, saisir John</td><td>Prénom saisi</td></tr><tr><td>Dans le champ date de naissance, saisir 01/01/2007</td><td>Date saisie</td></tr><tr><td>Dans le champ mot de passe, saisir MassEffect1!</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur le bouton suivant</td><td>Un message d’erreur est présent et l’utilisateur reste sur la page</td></tr><tr class="start"><td rowspan="6" class="grp">CDT12</td><td rowspan="6" class="grp">Créer un compte avec un prénom de 51 caractères (cas limite)</td><td>Accéder à la page de création de compte</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir Shepard</td><td>Nom saisi</td></tr><tr><td>Dans le champ prénom, saisir JohnnJohnnJohnnJohnnJohnnJohnnJohnnJohnnJohnnJohnnn</td><td>Prénom saisi</td></tr><tr><td>Dans le champ date de naissance, saisir 01/01/2007</td><td>Date saisie</td></tr><tr><td>Dans le champ mot de passe, saisir MassEffect1!</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur le bouton suivant</td><td>Un message d’erreur est présent et l’utilisateur reste sur la page</td></tr><tr class="start"><td rowspan="6" class="grp">CDT13</td><td rowspan="6" class="grp">Créer un compte avec un mot de passe de 51 caractères (cas limite)</td><td>Accéder à la page de création de compte</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir Shepard</td><td>Nom saisi</td></tr><tr><td>Dans le champ prénom, saisir John</td><td>Prénom saisi</td></tr><tr><td>Dans le champ date de naissance, saisir 01/01/2007</td><td>Date saisie</td></tr><tr><td>Dans le champ mot de passe, saisir MassEffect1!MassEffectMassEffectMassEffectMassEffec</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur le bouton suivant</td><td>Un message d’erreur est présent et l’utilisateur reste sur la page</td></tr><tr class="start"><td rowspan="7" class="grp">CDT14</td><td rowspan="7" class="grp">Présence des éléments sur la page des pièces justificatives</td><td>Accéder à la page des pièces justificatives</td><td>La page s’affiche</td></tr><tr><td>Vérifier la présence du bouton retour</td><td>Le bouton retour est présent</td></tr><tr><td>Vérifier la présence du titre « vos justificatifs »</td><td>Le titre est présent</td></tr><tr><td>Vérifier la présence des sections « documents à téléverser », « documents en cours de téléversement », « documents téléversés »</td><td>Les sections sont présentes</td></tr><tr><td>Vérifier la présence du bouton « parcourir »</td><td>Le bouton parcourir est présent et cliquable</td></tr><tr><td>Vérifier la présence du bouton enregistrer</td><td>Le bouton enregistrer est présent et cliquable</td></tr><tr><td>Vérifier la présence du bouton annuler</td><td>Le bouton annuler est présent et cliquable</td></tr><tr class="start"><td rowspan="2" class="grp">CDT15</td><td rowspan="2" class="grp">Présence des pièces justificatives à fournir</td><td>Accéder à la page des pièces justificatives</td><td>La page s’affiche</td></tr><tr><td>Tous les documents à téléverser sont demandés dans la section « documents à téléverser »</td><td>Les documents sont demandés</td></tr><tr class="start"><td rowspan="3" class="grp">CDT16</td><td rowspan="3" class="grp">Téléversement d’un document valide</td><td>Accéder à la page des pièces justificatives</td><td>La page s’affiche</td></tr><tr><td>Cliquer sur « parcourir »</td><td>La fonction de l’OS s’ouvre et permet de sélectionner un document valide</td></tr><tr><td>Sélectionner un document valide</td><td>La sélection d’un document valide bascule le document dans la section « en cours de téléversement»</td></tr><tr class="start"><td rowspan="3" class="grp">CDT17</td><td rowspan="3" class="grp">Téléversement d’un document invalide</td><td>Accéder à la page des pièces justificatives</td><td>La page s’affiche</td></tr><tr><td>Cliquer sur « parcourir »</td><td>La fonction de l’OS s’ouvre et permet de sélectionner un document valide</td></tr><tr><td>Sélectionner un document invalide (mauvais format et taille max)</td><td>Un message d’erreur explicite s’affiche</td></tr><tr class="start"><td rowspan="4" class="grp">CDT18</td><td rowspan="4" class="grp">Coupure API lors du téléversement</td><td>Accéder à la page des pièces justificatives</td><td>La page s’affiche</td></tr><tr><td>Cliquer sur « parcourir »</td><td>La fonction de l’OS s’ouvre et permet de sélectionner un document valide</td></tr><tr><td>Sélectionner un document valide</td><td>La sélection d’un document valide bascule le document dans la section « en cours de téléversement»</td></tr><tr><td>Couper l’API</td><td>Un message d’erreur explicite s’affiche</td></tr><tr class="start"><td rowspan="2" class="grp">CDT19</td><td rowspan="2" class="grp">Document téléversé</td><td>Accéder à la page des pièces justificatives</td><td>La page s’affiche</td></tr><tr><td>Vérifier que le document passe dans la section « Documents téléversés » lorsqu’il est validé</td><td>Le document est dans la bonne section</td></tr><tr class="start"><td rowspan="2" class="grp">CDT20</td><td rowspan="2" class="grp">Enregistrement des documents</td><td>Accéder à la page des pièces justificatives</td><td>La page s’affiche</td></tr><tr><td>Cliquer sur enregistrer</td><td>L’utilisateur est redirigé vers son tableau de bord, les documents sont présents en base</td></tr><tr class="start"><td rowspan="3" class="grp">CDT21</td><td rowspan="3" class="grp">Annuler le téléversement des documents</td><td>Accéder à la page des pièces justificatives</td><td>La page s’affiche</td></tr><tr><td>Cliquer sur annuler</td><td>Une pop-up s’affiche</td></tr><tr><td>Cliquer sur oui</td><td>L’utilisateur est redirigé vers la page d’accueil</td></tr><tr class="start"><td rowspan="3" class="grp">CDT22</td><td rowspan="3" class="grp">Annuler l’annulation du téléversement des documents</td><td>Accéder à la page des pièces justificatives</td><td>La page s’affiche</td></tr><tr><td>Cliquer sur annuler</td><td>Une pop-up s’affiche</td></tr><tr><td>Cliquer sur non</td><td>L’utilisateur reste sur la page</td></tr><tr class="start"><td rowspan="7" class="grp">CDT23</td><td rowspan="7" class="grp">Présence des éléments sur la page de connexion</td><td>Accéder à la page de connexion</td><td>La page s’affiche</td></tr><tr><td>Vérifier la présence du titre « connexion »</td><td>Le titre connexion est présent</td></tr><tr><td>Vérifier la présence du champ « nom »</td><td>Le champ nom est présent et éditable</td></tr><tr><td>Vérifier la présence du champ « prénom »</td><td>Le champ prénom est présent et éditable</td></tr><tr><td>Vérifier la présence du bouton « se connecter »</td><td>Le bouton se connecter est présent et cliquable</td></tr><tr><td>Vérifier la présence du bouton de biométrie</td><td>Le bouton de biométrie est présent et cliquable</td></tr><tr><td>Vérifier la présence du lien vers la page d’inscription</td><td>Le lien est présent et redirige vers la page d’inscription</td></tr><tr class="start"><td rowspan="4" class="grp">CDT24</td><td rowspan="4" class="grp">Se connecter avec une saisie valide (connexion:ok)</td><td>Accéder à la page de connexion</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir Shepard</td><td>Nom saisi</td></tr><tr><td>Dans le champ mot de passe, saisir MassEffect1!</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur se connecter</td><td>L’utilisateur est redirigé vers son tableau de bord, aucune information personnelle dans la réponse API</td></tr><tr class="start"><td rowspan="4" class="grp">CDT25</td><td rowspan="4" class="grp">Se connecter avec un mot de passe invalide</td><td>Accéder à la page de connexion</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir Shepard</td><td>Nom saisi</td></tr><tr><td>Dans le champ mot de passe, saisir TheWitcher1!</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur se connecter</td><td>Un message d’erreur explicite s’affiche, aucune information personnel dans la réponse API</td></tr><tr class="start"><td rowspan="5" class="grp">CDT26</td><td rowspan="5" class="grp">Se connecter avec une saisie valide et valider la 2FA</td><td>Accéder à la page de connexion</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir Shepard</td><td>Nom saisi</td></tr><tr><td>Dans le champ mot de passe, saisir MassEffect1!</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur se connecter</td><td>L’utilisateur est invité à suivre le parcours 2FA, aucune information personnel dans la réponse API</td></tr><tr><td>Suivre le parcours 2FA et contrôler la requête POST</td><td>L’utilisateur est redirigé vers son tableau de bord, la requête POST présente</td></tr><tr class="start"><td rowspan="5" class="grp">CDT27</td><td rowspan="5" class="grp">Se connecter avec une saisie valide et invalider la 2FA</td><td>Accéder à la page de connexion</td><td>La page s’affiche</td></tr><tr><td>Dans le champ nom, saisir Shepard</td><td>Nom saisi</td></tr><tr><td>Dans le champ mot de passe, saisir MassEffect1!</td><td>Mdp saisi et masqué</td></tr><tr><td>Cliquer sur se connecter</td><td>L’utilisateur est invité à suivre le parcours 2FA, aucune information personnel dans la réponse API</td></tr><tr><td>Faire échouer le parcours 2FA</td><td>Un message d’erreur explicite s’affiche</td></tr><tr class="start"><td rowspan="3" class="grp">CDT28</td><td rowspan="3" class="grp">Valider la connexion biométrique</td><td>Accéder à la page de connexion</td><td>La page s’affiche</td></tr><tr><td>Cliquer sur le bouton de biométrie</td><td>La fonction dédiée de l’OS est appelé</td></tr><tr><td>Valider l’authentification biométrique</td><td>L’utilisateur est redirigé vers son tableau de bord</td></tr><tr class="start"><td rowspan="3" class="grp">CDT29</td><td rowspan="3" class="grp">Invalider la connexion biométrique</td><td>Accéder à la page de connexion</td><td>La page s’affiche</td></tr><tr><td>Cliquer sur le bouton de biométrie</td><td>La fonction dédiée de l’OS est appelé</td></tr><tr><td>Invalider l’authentification biométrique</td><td>Un message d’erreur explicite s’affiche</td></tr><tr class="start"><td rowspan="2" class="grp">CDT30</td><td rowspan="2" class="grp">Connexion biométrique avec un appareil ne disposant pas de lecteur</td><td>Accéder à la page de connexion</td><td>La page s’affiche</td></tr><tr><td>Cliquer sur le bouton de biométrie</td><td>Un message d’erreur explicite s’affiche</td></tr><tr class="start"><td rowspan="3" class="grp">CDT31</td><td rowspan="3" class="grp">Invalider plusieurs fois la connexion biométrique</td><td>Accéder à la page de connexion</td><td>La page s’affiche</td></tr><tr><td>Cliquer sur le bouton de biométrie</td><td>La fonction dédiée de l’OS est appelé</td></tr><tr><td>Invalider plusieurs fois l’authentification biométrique</td><td>Un message d’erreur explicite s’affiche</td></tr><tr class="start"><td rowspan="3" class="grp">CDT32</td><td rowspan="3" class="grp">Annuler l’authentification biométrique</td><td>Accéder à la page de connexion</td><td>La page s’affiche</td></tr><tr><td>Cliquer sur le bouton de biométrie</td><td>La fonction dédiée de l’OS est appelé</td></tr><tr><td>Annuler l’authentification</td><td>La fonction disparaît et l’utilisateur reste sur la page de connexion</td></tr><tr><td>CDT33</td><td>Vérifier l’appel API lors de la récupération des données bancaires</td><td>Déclencher la récupération des données bancaires en se connectant avec un compte valide et inspecter la requête</td><td>La requête est envoyée, méthode GET, l’url est correct :<br>« https://banquedefrance.com/api/v2/banques/infos »<br>(attention au protocole, il doit être sécurisé)</td></tr><tr class="start"><td>CDT34</td><td>Récupération des données bancaires</td><td>Déclencher la récupération des données bancaires en se connectant avec un compte valide et inspecter le corps de la réponse API renvoyée</td><td>La réponse contient les données attendues : Identifiant du client, nom de la banque, numéro des comptes, types de comptes (courant et épargne), montants liés à chaque compte, heure de la demande, appareil ayant émit la demande</td></tr><tr class="start"><td rowspan="2" class="grp">CDT35</td><td rowspan="2" class="grp">Stockage et mise à jour en base</td><td>Contrôler la base de données après récupération des données bancaires</td><td>Les données sont présentes en base de données dans la table dédiée</td></tr><tr><td>Contrôler la base de données avec des soldes modifiés et actualisé (bouton rafraîchir ou F5)</td><td>Les données sont mises à jour lors du nouvel appel (pas de doublon)</td></tr><tr><td>CDT36</td><td>Dépassement du délai d’attente (30 secondes)</td><td>Retarder l’appel de l’API à 31 secondes puis déclencher l’appel</td><td>A 30 secondes l’appel est interrompu et un message d’erreur explicite s’affiche : « Une erreur technique est survenue, veuillez réitérer la demande ultérieurement »</td></tr><tr class="start"><td rowspan="3" class="grp">CDT37</td><td rowspan="3" class="grp">Limitation de fréquence (1 demande toutes les 5 minutes)</td><td>Effectuer un premier appel valide à l’API</td><td>L’appel est exécuté et les données sont affichées</td></tr><tr><td>Tenter un nouvel appel en moins de 5 minutes : cliquer sur « rafraîchir », recharger la page avec F5, changer d’onglet puis revenir et enfin se déconnecter et se reconnecter</td><td>Aucun nouvel appel n’est envoyé et un message explicite est affiché</td></tr><tr><td>Attendre 5 minutes et rafraîchir</td><td>L’appel est autorisé et exécuté</td></tr><tr class="start"><td rowspan="6" class="grp">CDT38</td><td rowspan="6" class="grp">Présence des éléments sur la page du tableau de bord</td><td>Se connecter avec un compte valide et accéder à la page tableau de bord</td><td>La page s’affiche et les informations s’affichent</td></tr><tr><td>Vérifier la présence du titre « Tableau de bord »</td><td>Le titre est présent</td></tr><tr><td>Vérifier la présence de chaque bloc par banque</td><td>Les blocs sont présents pour chaque banque</td></tr><tr><td>Vérifier la présence des informations dans un bloc</td><td>Les informations : banque, identifiant, numéro de compte, type de compte et solde sont présents ainsi que les informations récupérées par l’API</td></tr><tr><td>Vérifier la présence de la date de la dernière maj</td><td>La date de la dernière mise à jour est présente</td></tr><tr><td>Vérifier la présence du bouton « rafraîchir » puis cliquer dessus</td><td>Le bouton rafraîchir est présent, cliquable et appelle l’API. Il met à jour les données et la date</td></tr><tr class="start"><td rowspan="4" class="grp">CDT39</td><td rowspan="4" class="grp">Demande des derniers relevés</td><td>Se connecter avec un compte valide et accéder à la page tableau de bord</td><td>La page s’affiche et les informations s’affichent</td></tr><tr><td>Vérifier la présence du bouton « Télécharge mes relevés » et cliquer dessus</td><td>Le bouton est présent et appelle le service de la BDF : « https://banquedefrance.com/api/v2/banques/rlv » (attention au protocole sécurisé) qui renvoie le dernier relevé de compte de chaque banque au format PDF</td></tr><tr><td>Vérifier que la fonction de téléchargement de document est appelée</td><td>La fonction est appelée et permet de télécharger le relevé pour chaque banque au format PDF.</td></tr><tr><td>Vérifier que les informations ne sont pas stockées en base</td><td>Les informations ne sont pas stockées en base</td></tr><tr class="start"><td rowspan="5" class="grp">CDT40</td><td rowspan="5" class="grp">Affichage des transactions</td><td>Se connecter avec un compte valide et accéder à la page tableau de bord</td><td>La page s’affiche et les informations s’affichent</td></tr><tr><td>Vérifier que la flèche au niveau du solde est présente pour chaque bloc</td><td>La flèche est présente pour chaque bloc, est cliquable et permet d’ouvrir et fermer le dépliable</td></tr><tr><td>Vérifier que les transactions s’affichent selon les banques correspondantes</td><td>L’appel est sécurisée : « GET : https://banquedefrance.com/api/v2/banques/transactions », raison sociale, montant, date sont présents et les transactions s’affichent selon la banque correspondante</td></tr><tr><td>Rafraîchir et vérifier que les transactions se mettent à jour</td><td>Les transactions se mettent à jour</td></tr><tr><td>Vérifier la base de donnée</td><td>Les transactions ne sont pas stockées en base</td></tr><tr class="start"><td rowspan="5" class="grp">CDT41</td><td rowspan="5" class="grp">Affichage des éléments sur la page de suivi de consommation</td><td>Se connecter avec un compte valide et accéder à la page de suivi de consommation</td><td>La page s’affiche</td></tr><tr><td>Vérifier la présence du bouton retour au tableau de bord</td><td>Le bouton est présent, est cliquable et permet à l’utilisateur de retourner au tableau de bord</td></tr><tr><td>Vérifier la présence du titre Suivi de la consommation</td><td>Le titre est présent</td></tr><tr><td>Vérifier la présence du bandeau avec le texte « période » et tranche de date</td><td>Le bandeau est présent, le texte est présent, la période est présente « Du JJ/MM/AAAA au JJ/MM/AAAA » (à confirmer par la PO si la date est sélectionnable)</td></tr><tr><td>Vérifier la présence d’un graphique (camembert)</td><td>Le graphique est présent, il représente les dépenses, elles sont classées par type de dépense, couvrent l’ensemble des banques</td></tr><tr class="start"><td rowspan="2" class="grp">CDT42</td><td rowspan="2" class="grp">Assistant virtuel</td><td>Vérifier la présence de la bulle de l’assistant virtuel sur chaque page de l’application</td><td>La bulle est présente sur toutes les pages de l’application : connexion, inscription, téléversement des justificatifs, tableau de bord, suivi de la consommation. Elle est cliquable, s’ouvre et se ferme</td></tr><tr><td>Vérifier la présence des deux options « conseil sur les consommations » et « conseil sur l’épargne » puis cliquer sur chacune d’elles</td><td>Les deux options sont présentes, sont cliquables et redirigent vers la page de prise de rendez-vous avec un conseiller</td></tr></tbody></table></div></section><section class="sheet" id="s2"><h2>Scénarios sprint 1 et 2</h2><div class="table-wrap"><table class="data"><thead><tr><th scope='col'>Identifiant du scénario</th><th scope='col'>Nom du scénario</th><th scope='col'>Cas de tests associés</th><th scope='col'>Criticité</th></tr></thead><tbody><tr class="start"><td rowspan="13" class="grp">SC1</td><td rowspan="13" class="grp">Création d’un compte utilisateur</td><td>Cas de test 1</td><td rowspan="13" class="crit crit-critique grp">Critique</td></tr><tr><td>Cas de test 2</td></tr><tr><td>Cas de test 3</td></tr><tr><td>Cas de test 4</td></tr><tr><td>Cas de test 5</td></tr><tr><td>Cas de test 6</td></tr><tr><td>Cas de test 7</td></tr><tr><td>Cas de test 8</td></tr><tr><td>Cas de test 9</td></tr><tr><td>Cas de test 10</td></tr><tr><td>Cas de test 11</td></tr><tr><td>Cas de test 12</td></tr><tr><td>Cas de test 13</td></tr><tr class="start"><td rowspan="9" class="grp">SC2</td><td rowspan="9" class="grp">Téléversement des pièces justificatives</td><td>Cas de test 14</td><td rowspan="9" class="crit crit-critique grp">Critique</td></tr><tr><td>Cas de test 15</td></tr><tr><td>Cas de test 16</td></tr><tr><td>Cas de test 17</td></tr><tr><td>Cas de test 18</td></tr><tr><td>Cas de test 19</td></tr><tr><td>Cas de test 20</td></tr><tr><td>Cas de test 21</td></tr><tr><td>Cas de test 22</td></tr><tr class="start"><td rowspan="5" class="grp">SC3</td><td rowspan="5" class="grp">Authentification double facteur</td><td>Cas de test 23</td><td rowspan="5" class="crit crit-critique grp">Critique</td></tr><tr><td>Cas de test 24</td></tr><tr><td>Cas de test 25</td></tr><tr><td>Cas de test 26</td></tr><tr><td>Cas de test 27</td></tr><tr class="start"><td rowspan="5" class="grp">SC4</td><td rowspan="5" class="grp">Authentification biométrique</td><td>Cas de test 28</td><td rowspan="5" class="crit crit-critique grp">Critique</td></tr><tr><td>Cas de test 29</td></tr><tr><td>Cas de test 30</td></tr><tr><td>Cas de test 31</td></tr><tr><td>Cas de test 32</td></tr></tbody></table></div></section><section class="sheet" id="s3"><h2>Scénarios sprint 3</h2><div class="table-wrap"><table class="data"><thead><tr><th scope='col'>Identifiant du scénario</th><th scope='col'>Nom du scénario</th><th scope='col'>Cas de tests associés</th><th scope='col'>Criticité</th></tr></thead><tbody><tr class="start"><td rowspan="5" class="grp">SC5</td><td rowspan="5" class="grp">Interconnexions bancaires</td><td>Cas de test 33</td><td rowspan="5" class="crit crit-critique grp">Critique</td></tr><tr><td>Cas de test 34</td></tr><tr><td>Cas de test 35</td></tr><tr><td>Cas de test 36</td></tr><tr><td>Cas de test 37</td></tr><tr><td>SC6</td><td>IHM Tableau de bord</td><td>Cas de test 38</td><td class="crit crit-critique">Critique</td></tr><tr><td>SC7</td><td>Téléchargement des relevés de compte</td><td>Cas de test 39</td><td class="crit crit-majeure">Majeure</td></tr></tbody></table></div></section><section class="sheet" id="s4"><h2>Scénarios sprint 4</h2><div class="table-wrap"><table class="data"><thead><tr><th scope='col'>Identifiant du scénario</th><th scope='col'>Nom du scénario</th><th scope='col'>Cas de tests associés</th><th scope='col'>Criticité</th></tr></thead><tbody><tr><td>SC8</td><td>Affichage des transactions par banque</td><td>Cas de test 40</td><td class="crit crit-critique">Critique</td></tr></tbody></table></div></section><section class="sheet" id="s5"><h2>Scénarios sprint 5</h2><div class="table-wrap"><table class="data"><thead><tr><th scope='col'>Identifiant du scénario</th><th scope='col'>Nom du scénario</th><th scope='col'>Cas de tests associés</th><th scope='col'>Criticité</th></tr></thead><tbody><tr><td>SC9</td><td>Affichage du graphique du suivi de consommation</td><td>Cas de test 41</td><td class="crit crit-majeure">Majeure</td></tr></tbody></table></div></section><section class="sheet" id="s6"><h2>Scénarios sprint 6</h2><div class="table-wrap"><table class="data"><thead><tr><th scope='col'>Identifiant du scénario</th><th scope='col'>Nom du scénario</th><th scope='col'>Cas de tests associés</th><th scope='col'>Criticité</th></tr></thead><tbody><tr><td>SC10</td><td>Assistant virtuel</td><td>Cas de test 42</td><td class="crit crit-mineure">Mineure</td></tr></tbody></table></div></section>
-<p class="preview-foot">Aperçu en lecture seule généré à partir du fichier xlsx ; le fichier à télécharger reste la version de référence.</p>
-</div>
-<script src="../config.js"></script><script src="../main.js"></script>
-</body></html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cahier de recette · TOMSEN</title>
+    <meta name="color-scheme" content="light dark" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div class="preview-wide">
+      <header class="preview-head">
+        <a class="back" href="../index.html#livrables">← Retour au projet</a>
+        <h1>Cahier de recette</h1>
+        <p>
+          Exigences, cas de test détaillés (étapes et résultats attendus) et
+          scénarios regroupés par sprint.
+        </p>
+        <div class="cta">
+          <a class="btn" href="../documents/cahier-de-recette-p11.xlsx" download
+            >Télécharger le fichier xlsx</a
+          >
+        </div>
+        <nav class="sheetnav" aria-label="Feuilles">
+          <a href="#s0">Exigences</a><a href="#s1">Espace cas de tests</a
+          ><a href="#s2">Scénarios sprint 1 et 2</a
+          ><a href="#s3">Scénarios sprint 3</a
+          ><a href="#s4">Scénarios sprint 4</a
+          ><a href="#s5">Scénarios sprint 5</a
+          ><a href="#s6">Scénarios sprint 6</a>
+        </nav>
+      </header>
+      <section class="sheet" id="s0">
+        <h2>Exigences</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th scope="col">Exigence</th>
+                <th scope="col">Nom de l&#x27;exigence</th>
+                <th scope="col">Cas de test associé</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>TOM-6</td>
+                <td>Création de comptes d&#x27;utilisateurs sécurisés</td>
+                <td>Cas de test de 1 à 13</td>
+              </tr>
+              <tr>
+                <td>TOM-7</td>
+                <td>Téléversements des pièces justificatives</td>
+                <td>Cas de test de 14 à 22</td>
+              </tr>
+              <tr>
+                <td>TOM-8</td>
+                <td>Authentification à double facteur</td>
+                <td>Cas de test de 23 à 27</td>
+              </tr>
+              <tr>
+                <td>TOM-9</td>
+                <td>Authentification biométrique</td>
+                <td>Cas de test de 28 à 32</td>
+              </tr>
+              <tr>
+                <td>TOM-10</td>
+                <td>Interconnexions bancaires</td>
+                <td>Cas de test de 33 à 37</td>
+              </tr>
+              <tr>
+                <td>TOM-11</td>
+                <td>IHM Tableau de bord</td>
+                <td>Cas de test 38</td>
+              </tr>
+              <tr>
+                <td>TOM-12</td>
+                <td>Téléchargements des relevés de compte</td>
+                <td>Cas de test 39</td>
+              </tr>
+              <tr>
+                <td>TOM-13</td>
+                <td>Interconnexions bancaires</td>
+                <td>Cas de test 40</td>
+              </tr>
+              <tr>
+                <td>TOM-14</td>
+                <td>Interconnexions bancaires</td>
+                <td>Cas de test 41</td>
+              </tr>
+              <tr>
+                <td>TOM-15</td>
+                <td>Conseiller virtuel</td>
+                <td>Cas de test 42</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="sheet" id="s1">
+        <h2>Espace cas de tests</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th scope="col">Numéro cas de test</th>
+                <th scope="col">Nom du cas de test</th>
+                <th scope="col">Étapes - Mode opératoires</th>
+                <th scope="col">Résultat attendu</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="start">
+                <td rowspan="7" class="grp">CDT1</td>
+                <td rowspan="7" class="grp">
+                  Présence du formulaire de création de compte
+                </td>
+                <td>Accéder à la page de création de compte</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du champ nom</td>
+                <td>Le champ nom est présent et éditable</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du champ prénom</td>
+                <td>Le champ prénom est présent et éditable</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du champ date de naissance</td>
+                <td>Le champ date de naissance est présent et éditable</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du champ mot de passe</td>
+                <td>Le champ mot de passe est présent et éditable</td>
+              </tr>
+              <tr>
+                <td>Le bouton suivant est présent</td>
+                <td>Le bouton suivant est présent et cliquable</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du lien vers la page de connexion</td>
+                <td>
+                  Le lien est présent et redirige vers la page de connexion
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="6" class="grp">CDT2</td>
+                <td rowspan="6" class="grp">
+                  Créer un compte avec une saisie conforme
+                </td>
+                <td>Accéder à la page de création de compte</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Dans le champ nom, saisir Shepard</td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ prénom, saisir John</td>
+                <td>Prénom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ date de naissance, saisir 01/01/2007</td>
+                <td>Date saisie</td>
+              </tr>
+              <tr>
+                <td>Dans le champ mot de passe, saisir MassEffect1!</td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton suivant</td>
+                <td>Redirection vers la page des justificatifs</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="6" class="grp">CDT3</td>
+                <td rowspan="6" class="grp">
+                  Créer un compte avec un prénom invalide
+                </td>
+                <td>Accéder à la page de création de compte</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Dans le champ nom, saisir Shepard</td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ prénom, saisir 123</td>
+                <td>Prénom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ date de naissance, saisir 01/01/2007</td>
+                <td>Date saisie</td>
+              </tr>
+              <tr>
+                <td>Dans le champ mot de passe, saisir MassEffect1!</td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton suivant</td>
+                <td>
+                  Un message d’erreur est présent et l’utilisateur reste sur la
+                  page
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="6" class="grp">CDT4</td>
+                <td rowspan="6" class="grp">
+                  Créer un compte avec un nom invalide
+                </td>
+                <td>Accéder à la page de création de compte</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Dans le champ nom, saisir 123</td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ prénom, saisir John</td>
+                <td>Prénom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ date de naissance, saisir 01/01/2007</td>
+                <td>Date saisie</td>
+              </tr>
+              <tr>
+                <td>Dans le champ mot de passe, saisir MassEffect1!</td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton suivant</td>
+                <td>
+                  Un message d’erreur est présent et l’utilisateur reste sur la
+                  page
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="6" class="grp">CDT5</td>
+                <td rowspan="6" class="grp">
+                  Créer un compte avec une date invalide
+                </td>
+                <td>Accéder à la page de création de compte</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Dans le champ nom, saisir Shepard</td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ prénom, saisir John</td>
+                <td>Prénom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ date de naissance, saisir 01/01/2008</td>
+                <td>Date saisie</td>
+              </tr>
+              <tr>
+                <td>Dans le champ mot de passe, saisir MassEffect1!</td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton suivant</td>
+                <td>
+                  Un message d’erreur est présent et l’utilisateur reste sur la
+                  page
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="6" class="grp">CDT6</td>
+                <td rowspan="6" class="grp">
+                  Créer un compte avec une date au mauvais format
+                </td>
+                <td>Accéder à la page de création de compte</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Dans le champ nom, saisir Shepard</td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ prénom, saisir John</td>
+                <td>Prénom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ date de naissance, saisir 01.01,2007</td>
+                <td>Date saisie</td>
+              </tr>
+              <tr>
+                <td>Dans le champ mot de passe, saisir MassEffect1!</td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton suivant</td>
+                <td>
+                  Un message d’erreur est présent et l’utilisateur reste sur la
+                  page
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="6" class="grp">CDT7</td>
+                <td rowspan="6" class="grp">
+                  Créer un compte avec mdp trop court
+                </td>
+                <td>Accéder à la page de création de compte</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Dans le champ nom, saisir Shepard</td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ prénom, saisir John</td>
+                <td>Prénom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ date de naissance, saisir 01/01/2007</td>
+                <td>Date saisie</td>
+              </tr>
+              <tr>
+                <td>Dans le champ mot de passe, saisir M1!</td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton suivant</td>
+                <td>
+                  Un message d’erreur est présent et l’utilisateur reste sur la
+                  page
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="6" class="grp">CDT8</td>
+                <td rowspan="6" class="grp">
+                  Créer un compte avec mdp sans caractères spéciaux
+                </td>
+                <td>Accéder à la page de création de compte</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Dans le champ nom, saisir Shepard</td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ prénom, saisir John</td>
+                <td>Prénom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ date de naissance, saisir 01/01/2007</td>
+                <td>Date saisie</td>
+              </tr>
+              <tr>
+                <td>Dans le champ mot de passe, saisir MassEffect1</td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton suivant</td>
+                <td>
+                  Un message d’erreur est présent et l’utilisateur reste sur la
+                  page
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="6" class="grp">CDT9</td>
+                <td rowspan="6" class="grp">
+                  Créer un compte avec mdp sans chiffres
+                </td>
+                <td>Accéder à la page de création de compte</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Dans le champ nom, saisir Shepard</td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ prénom, saisir John</td>
+                <td>Prénom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ date de naissance, saisir 01/01/2007</td>
+                <td>Date saisie</td>
+              </tr>
+              <tr>
+                <td>Dans le champ mot de passe, saisir MassEffect!</td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton suivant</td>
+                <td>
+                  Un message d’erreur est présent et l’utilisateur reste sur la
+                  page
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="6" class="grp">CDT10</td>
+                <td rowspan="6" class="grp">
+                  Créer un compte avec mdp identique à la date de naissance
+                </td>
+                <td>Accéder à la page de création de compte</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Dans le champ nom, saisir Shepard</td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ prénom, saisir John</td>
+                <td>Prénom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ date de naissance, saisir 01/01/2007</td>
+                <td>Date saisie</td>
+              </tr>
+              <tr>
+                <td>Dans le champ mot de passe, saisir 01/01/2007</td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton suivant</td>
+                <td>
+                  Un message d’erreur est présent et l’utilisateur reste sur la
+                  page
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="6" class="grp">CDT11</td>
+                <td rowspan="6" class="grp">
+                  Créer un compte avec un nom de 51 caractères (cas limite)
+                </td>
+                <td>Accéder à la page de création de compte</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>
+                  Dans le champ nom, saisir
+                  SheparddddSheparddddSheparddddSheparddddSheparddddd
+                </td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ prénom, saisir John</td>
+                <td>Prénom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ date de naissance, saisir 01/01/2007</td>
+                <td>Date saisie</td>
+              </tr>
+              <tr>
+                <td>Dans le champ mot de passe, saisir MassEffect1!</td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton suivant</td>
+                <td>
+                  Un message d’erreur est présent et l’utilisateur reste sur la
+                  page
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="6" class="grp">CDT12</td>
+                <td rowspan="6" class="grp">
+                  Créer un compte avec un prénom de 51 caractères (cas limite)
+                </td>
+                <td>Accéder à la page de création de compte</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Dans le champ nom, saisir Shepard</td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>
+                  Dans le champ prénom, saisir
+                  JohnnJohnnJohnnJohnnJohnnJohnnJohnnJohnnJohnnJohnnn
+                </td>
+                <td>Prénom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ date de naissance, saisir 01/01/2007</td>
+                <td>Date saisie</td>
+              </tr>
+              <tr>
+                <td>Dans le champ mot de passe, saisir MassEffect1!</td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton suivant</td>
+                <td>
+                  Un message d’erreur est présent et l’utilisateur reste sur la
+                  page
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="6" class="grp">CDT13</td>
+                <td rowspan="6" class="grp">
+                  Créer un compte avec un mot de passe de 51 caractères (cas
+                  limite)
+                </td>
+                <td>Accéder à la page de création de compte</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Dans le champ nom, saisir Shepard</td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ prénom, saisir John</td>
+                <td>Prénom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ date de naissance, saisir 01/01/2007</td>
+                <td>Date saisie</td>
+              </tr>
+              <tr>
+                <td>
+                  Dans le champ mot de passe, saisir
+                  MassEffect1!MassEffectMassEffectMassEffectMassEffec
+                </td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton suivant</td>
+                <td>
+                  Un message d’erreur est présent et l’utilisateur reste sur la
+                  page
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="7" class="grp">CDT14</td>
+                <td rowspan="7" class="grp">
+                  Présence des éléments sur la page des pièces justificatives
+                </td>
+                <td>Accéder à la page des pièces justificatives</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du bouton retour</td>
+                <td>Le bouton retour est présent</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du titre « vos justificatifs »</td>
+                <td>Le titre est présent</td>
+              </tr>
+              <tr>
+                <td>
+                  Vérifier la présence des sections « documents à téléverser »,
+                  « documents en cours de téléversement », « documents
+                  téléversés »
+                </td>
+                <td>Les sections sont présentes</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du bouton « parcourir »</td>
+                <td>Le bouton parcourir est présent et cliquable</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du bouton enregistrer</td>
+                <td>Le bouton enregistrer est présent et cliquable</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du bouton annuler</td>
+                <td>Le bouton annuler est présent et cliquable</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="2" class="grp">CDT15</td>
+                <td rowspan="2" class="grp">
+                  Présence des pièces justificatives à fournir
+                </td>
+                <td>Accéder à la page des pièces justificatives</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>
+                  Tous les documents à téléverser sont demandés dans la section
+                  « documents à téléverser »
+                </td>
+                <td>Les documents sont demandés</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="3" class="grp">CDT16</td>
+                <td rowspan="3" class="grp">
+                  Téléversement d’un document valide
+                </td>
+                <td>Accéder à la page des pièces justificatives</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur « parcourir »</td>
+                <td>
+                  La fonction de l’OS s’ouvre et permet de sélectionner un
+                  document valide
+                </td>
+              </tr>
+              <tr>
+                <td>Sélectionner un document valide</td>
+                <td>
+                  La sélection d’un document valide bascule le document dans la
+                  section « en cours de téléversement»
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="3" class="grp">CDT17</td>
+                <td rowspan="3" class="grp">
+                  Téléversement d’un document invalide
+                </td>
+                <td>Accéder à la page des pièces justificatives</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur « parcourir »</td>
+                <td>
+                  La fonction de l’OS s’ouvre et permet de sélectionner un
+                  document valide
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Sélectionner un document invalide (mauvais format et taille
+                  max)
+                </td>
+                <td>Un message d’erreur explicite s’affiche</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="4" class="grp">CDT18</td>
+                <td rowspan="4" class="grp">
+                  Coupure API lors du téléversement
+                </td>
+                <td>Accéder à la page des pièces justificatives</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur « parcourir »</td>
+                <td>
+                  La fonction de l’OS s’ouvre et permet de sélectionner un
+                  document valide
+                </td>
+              </tr>
+              <tr>
+                <td>Sélectionner un document valide</td>
+                <td>
+                  La sélection d’un document valide bascule le document dans la
+                  section « en cours de téléversement»
+                </td>
+              </tr>
+              <tr>
+                <td>Couper l’API</td>
+                <td>Un message d’erreur explicite s’affiche</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="2" class="grp">CDT19</td>
+                <td rowspan="2" class="grp">Document téléversé</td>
+                <td>Accéder à la page des pièces justificatives</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>
+                  Vérifier que le document passe dans la section « Documents
+                  téléversés » lorsqu’il est validé
+                </td>
+                <td>Le document est dans la bonne section</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="2" class="grp">CDT20</td>
+                <td rowspan="2" class="grp">Enregistrement des documents</td>
+                <td>Accéder à la page des pièces justificatives</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur enregistrer</td>
+                <td>
+                  L’utilisateur est redirigé vers son tableau de bord, les
+                  documents sont présents en base
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="3" class="grp">CDT21</td>
+                <td rowspan="3" class="grp">
+                  Annuler le téléversement des documents
+                </td>
+                <td>Accéder à la page des pièces justificatives</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur annuler</td>
+                <td>Une pop-up s’affiche</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur oui</td>
+                <td>L’utilisateur est redirigé vers la page d’accueil</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="3" class="grp">CDT22</td>
+                <td rowspan="3" class="grp">
+                  Annuler l’annulation du téléversement des documents
+                </td>
+                <td>Accéder à la page des pièces justificatives</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur annuler</td>
+                <td>Une pop-up s’affiche</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur non</td>
+                <td>L’utilisateur reste sur la page</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="7" class="grp">CDT23</td>
+                <td rowspan="7" class="grp">
+                  Présence des éléments sur la page de connexion
+                </td>
+                <td>Accéder à la page de connexion</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du titre « connexion »</td>
+                <td>Le titre connexion est présent</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du champ « nom »</td>
+                <td>Le champ nom est présent et éditable</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du champ « prénom »</td>
+                <td>Le champ prénom est présent et éditable</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du bouton « se connecter »</td>
+                <td>Le bouton se connecter est présent et cliquable</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du bouton de biométrie</td>
+                <td>Le bouton de biométrie est présent et cliquable</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du lien vers la page d’inscription</td>
+                <td>
+                  Le lien est présent et redirige vers la page d’inscription
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="4" class="grp">CDT24</td>
+                <td rowspan="4" class="grp">
+                  Se connecter avec une saisie valide (connexion:ok)
+                </td>
+                <td>Accéder à la page de connexion</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Dans le champ nom, saisir Shepard</td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ mot de passe, saisir MassEffect1!</td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur se connecter</td>
+                <td>
+                  L’utilisateur est redirigé vers son tableau de bord, aucune
+                  information personnelle dans la réponse API
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="4" class="grp">CDT25</td>
+                <td rowspan="4" class="grp">
+                  Se connecter avec un mot de passe invalide
+                </td>
+                <td>Accéder à la page de connexion</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Dans le champ nom, saisir Shepard</td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ mot de passe, saisir TheWitcher1!</td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur se connecter</td>
+                <td>
+                  Un message d’erreur explicite s’affiche, aucune information
+                  personnel dans la réponse API
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="5" class="grp">CDT26</td>
+                <td rowspan="5" class="grp">
+                  Se connecter avec une saisie valide et valider la 2FA
+                </td>
+                <td>Accéder à la page de connexion</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Dans le champ nom, saisir Shepard</td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ mot de passe, saisir MassEffect1!</td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur se connecter</td>
+                <td>
+                  L’utilisateur est invité à suivre le parcours 2FA, aucune
+                  information personnel dans la réponse API
+                </td>
+              </tr>
+              <tr>
+                <td>Suivre le parcours 2FA et contrôler la requête POST</td>
+                <td>
+                  L’utilisateur est redirigé vers son tableau de bord, la
+                  requête POST présente
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="5" class="grp">CDT27</td>
+                <td rowspan="5" class="grp">
+                  Se connecter avec une saisie valide et invalider la 2FA
+                </td>
+                <td>Accéder à la page de connexion</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Dans le champ nom, saisir Shepard</td>
+                <td>Nom saisi</td>
+              </tr>
+              <tr>
+                <td>Dans le champ mot de passe, saisir MassEffect1!</td>
+                <td>Mdp saisi et masqué</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur se connecter</td>
+                <td>
+                  L’utilisateur est invité à suivre le parcours 2FA, aucune
+                  information personnel dans la réponse API
+                </td>
+              </tr>
+              <tr>
+                <td>Faire échouer le parcours 2FA</td>
+                <td>Un message d’erreur explicite s’affiche</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="3" class="grp">CDT28</td>
+                <td rowspan="3" class="grp">
+                  Valider la connexion biométrique
+                </td>
+                <td>Accéder à la page de connexion</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton de biométrie</td>
+                <td>La fonction dédiée de l’OS est appelé</td>
+              </tr>
+              <tr>
+                <td>Valider l’authentification biométrique</td>
+                <td>L’utilisateur est redirigé vers son tableau de bord</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="3" class="grp">CDT29</td>
+                <td rowspan="3" class="grp">
+                  Invalider la connexion biométrique
+                </td>
+                <td>Accéder à la page de connexion</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton de biométrie</td>
+                <td>La fonction dédiée de l’OS est appelé</td>
+              </tr>
+              <tr>
+                <td>Invalider l’authentification biométrique</td>
+                <td>Un message d’erreur explicite s’affiche</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="2" class="grp">CDT30</td>
+                <td rowspan="2" class="grp">
+                  Connexion biométrique avec un appareil ne disposant pas de
+                  lecteur
+                </td>
+                <td>Accéder à la page de connexion</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton de biométrie</td>
+                <td>Un message d’erreur explicite s’affiche</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="3" class="grp">CDT31</td>
+                <td rowspan="3" class="grp">
+                  Invalider plusieurs fois la connexion biométrique
+                </td>
+                <td>Accéder à la page de connexion</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton de biométrie</td>
+                <td>La fonction dédiée de l’OS est appelé</td>
+              </tr>
+              <tr>
+                <td>Invalider plusieurs fois l’authentification biométrique</td>
+                <td>Un message d’erreur explicite s’affiche</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="3" class="grp">CDT32</td>
+                <td rowspan="3" class="grp">
+                  Annuler l’authentification biométrique
+                </td>
+                <td>Accéder à la page de connexion</td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>Cliquer sur le bouton de biométrie</td>
+                <td>La fonction dédiée de l’OS est appelé</td>
+              </tr>
+              <tr>
+                <td>Annuler l’authentification</td>
+                <td>
+                  La fonction disparaît et l’utilisateur reste sur la page de
+                  connexion
+                </td>
+              </tr>
+              <tr>
+                <td>CDT33</td>
+                <td>
+                  Vérifier l’appel API lors de la récupération des données
+                  bancaires
+                </td>
+                <td>
+                  Déclencher la récupération des données bancaires en se
+                  connectant avec un compte valide et inspecter la requête
+                </td>
+                <td>
+                  La requête est envoyée, méthode GET, l’url est correct :<br />« https://banquedefrance.com/api/v2/banques/infos »<br />(attention
+                  au protocole, il doit être sécurisé)
+                </td>
+              </tr>
+              <tr class="start">
+                <td>CDT34</td>
+                <td>Récupération des données bancaires</td>
+                <td>
+                  Déclencher la récupération des données bancaires en se
+                  connectant avec un compte valide et inspecter le corps de la
+                  réponse API renvoyée
+                </td>
+                <td>
+                  La réponse contient les données attendues : Identifiant du
+                  client, nom de la banque, numéro des comptes, types de comptes
+                  (courant et épargne), montants liés à chaque compte, heure de
+                  la demande, appareil ayant émit la demande
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="2" class="grp">CDT35</td>
+                <td rowspan="2" class="grp">Stockage et mise à jour en base</td>
+                <td>
+                  Contrôler la base de données après récupération des données
+                  bancaires
+                </td>
+                <td>
+                  Les données sont présentes en base de données dans la table
+                  dédiée
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Contrôler la base de données avec des soldes modifiés et
+                  actualisé (bouton rafraîchir ou F5)
+                </td>
+                <td>
+                  Les données sont mises à jour lors du nouvel appel (pas de
+                  doublon)
+                </td>
+              </tr>
+              <tr>
+                <td>CDT36</td>
+                <td>Dépassement du délai d’attente (30 secondes)</td>
+                <td>
+                  Retarder l’appel de l’API à 31 secondes puis déclencher
+                  l’appel
+                </td>
+                <td>
+                  A 30 secondes l’appel est interrompu et un message d’erreur
+                  explicite s’affiche : « Une erreur technique est survenue,
+                  veuillez réitérer la demande ultérieurement »
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="3" class="grp">CDT37</td>
+                <td rowspan="3" class="grp">
+                  Limitation de fréquence (1 demande toutes les 5 minutes)
+                </td>
+                <td>Effectuer un premier appel valide à l’API</td>
+                <td>L’appel est exécuté et les données sont affichées</td>
+              </tr>
+              <tr>
+                <td>
+                  Tenter un nouvel appel en moins de 5 minutes : cliquer sur
+                  « rafraîchir », recharger la page avec F5, changer d’onglet
+                  puis revenir et enfin se déconnecter et se reconnecter
+                </td>
+                <td>
+                  Aucun nouvel appel n’est envoyé et un message explicite est
+                  affiché
+                </td>
+              </tr>
+              <tr>
+                <td>Attendre 5 minutes et rafraîchir</td>
+                <td>L’appel est autorisé et exécuté</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="6" class="grp">CDT38</td>
+                <td rowspan="6" class="grp">
+                  Présence des éléments sur la page du tableau de bord
+                </td>
+                <td>
+                  Se connecter avec un compte valide et accéder à la page
+                  tableau de bord
+                </td>
+                <td>La page s’affiche et les informations s’affichent</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du titre « Tableau de bord »</td>
+                <td>Le titre est présent</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence de chaque bloc par banque</td>
+                <td>Les blocs sont présents pour chaque banque</td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence des informations dans un bloc</td>
+                <td>
+                  Les informations : banque, identifiant, numéro de compte, type
+                  de compte et solde sont présents ainsi que les informations
+                  récupérées par l’API
+                </td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence de la date de la dernière maj</td>
+                <td>La date de la dernière mise à jour est présente</td>
+              </tr>
+              <tr>
+                <td>
+                  Vérifier la présence du bouton « rafraîchir » puis cliquer
+                  dessus
+                </td>
+                <td>
+                  Le bouton rafraîchir est présent, cliquable et appelle l’API.
+                  Il met à jour les données et la date
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="4" class="grp">CDT39</td>
+                <td rowspan="4" class="grp">Demande des derniers relevés</td>
+                <td>
+                  Se connecter avec un compte valide et accéder à la page
+                  tableau de bord
+                </td>
+                <td>La page s’affiche et les informations s’affichent</td>
+              </tr>
+              <tr>
+                <td>
+                  Vérifier la présence du bouton « Télécharge mes relevés » et
+                  cliquer dessus
+                </td>
+                <td>
+                  Le bouton est présent et appelle le service de la BDF :
+                  « https://banquedefrance.com/api/v2/banques/rlv » (attention
+                  au protocole sécurisé) qui renvoie le dernier relevé de compte
+                  de chaque banque au format PDF
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Vérifier que la fonction de téléchargement de document est
+                  appelée
+                </td>
+                <td>
+                  La fonction est appelée et permet de télécharger le relevé
+                  pour chaque banque au format PDF.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Vérifier que les informations ne sont pas stockées en base
+                </td>
+                <td>Les informations ne sont pas stockées en base</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="5" class="grp">CDT40</td>
+                <td rowspan="5" class="grp">Affichage des transactions</td>
+                <td>
+                  Se connecter avec un compte valide et accéder à la page
+                  tableau de bord
+                </td>
+                <td>La page s’affiche et les informations s’affichent</td>
+              </tr>
+              <tr>
+                <td>
+                  Vérifier que la flèche au niveau du solde est présente pour
+                  chaque bloc
+                </td>
+                <td>
+                  La flèche est présente pour chaque bloc, est cliquable et
+                  permet d’ouvrir et fermer le dépliable
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Vérifier que les transactions s’affichent selon les banques
+                  correspondantes
+                </td>
+                <td>
+                  L’appel est sécurisée : « GET :
+                  https://banquedefrance.com/api/v2/banques/transactions »,
+                  raison sociale, montant, date sont présents et les
+                  transactions s’affichent selon la banque correspondante
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Rafraîchir et vérifier que les transactions se mettent à jour
+                </td>
+                <td>Les transactions se mettent à jour</td>
+              </tr>
+              <tr>
+                <td>Vérifier la base de donnée</td>
+                <td>Les transactions ne sont pas stockées en base</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="5" class="grp">CDT41</td>
+                <td rowspan="5" class="grp">
+                  Affichage des éléments sur la page de suivi de consommation
+                </td>
+                <td>
+                  Se connecter avec un compte valide et accéder à la page de
+                  suivi de consommation
+                </td>
+                <td>La page s’affiche</td>
+              </tr>
+              <tr>
+                <td>
+                  Vérifier la présence du bouton retour au tableau de bord
+                </td>
+                <td>
+                  Le bouton est présent, est cliquable et permet à l’utilisateur
+                  de retourner au tableau de bord
+                </td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence du titre Suivi de la consommation</td>
+                <td>Le titre est présent</td>
+              </tr>
+              <tr>
+                <td>
+                  Vérifier la présence du bandeau avec le texte « période » et
+                  tranche de date
+                </td>
+                <td>
+                  Le bandeau est présent, le texte est présent, la période est
+                  présente « Du JJ/MM/AAAA au JJ/MM/AAAA » (à confirmer par la
+                  PO si la date est sélectionnable)
+                </td>
+              </tr>
+              <tr>
+                <td>Vérifier la présence d’un graphique (camembert)</td>
+                <td>
+                  Le graphique est présent, il représente les dépenses, elles
+                  sont classées par type de dépense, couvrent l’ensemble des
+                  banques
+                </td>
+              </tr>
+              <tr class="start">
+                <td rowspan="2" class="grp">CDT42</td>
+                <td rowspan="2" class="grp">Assistant virtuel</td>
+                <td>
+                  Vérifier la présence de la bulle de l’assistant virtuel sur
+                  chaque page de l’application
+                </td>
+                <td>
+                  La bulle est présente sur toutes les pages de l’application :
+                  connexion, inscription, téléversement des justificatifs,
+                  tableau de bord, suivi de la consommation. Elle est cliquable,
+                  s’ouvre et se ferme
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Vérifier la présence des deux options « conseil sur les
+                  consommations » et « conseil sur l’épargne » puis cliquer sur
+                  chacune d’elles
+                </td>
+                <td>
+                  Les deux options sont présentes, sont cliquables et redirigent
+                  vers la page de prise de rendez-vous avec un conseiller
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="sheet" id="s2">
+        <h2>Scénarios sprint 1 et 2</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th scope="col">Identifiant du scénario</th>
+                <th scope="col">Nom du scénario</th>
+                <th scope="col">Cas de tests associés</th>
+                <th scope="col">Criticité</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="start">
+                <td rowspan="13" class="grp">SC1</td>
+                <td rowspan="13" class="grp">
+                  Création d’un compte utilisateur
+                </td>
+                <td>Cas de test 1</td>
+                <td rowspan="13" class="crit crit-critique grp">Critique</td>
+              </tr>
+              <tr>
+                <td>Cas de test 2</td>
+              </tr>
+              <tr>
+                <td>Cas de test 3</td>
+              </tr>
+              <tr>
+                <td>Cas de test 4</td>
+              </tr>
+              <tr>
+                <td>Cas de test 5</td>
+              </tr>
+              <tr>
+                <td>Cas de test 6</td>
+              </tr>
+              <tr>
+                <td>Cas de test 7</td>
+              </tr>
+              <tr>
+                <td>Cas de test 8</td>
+              </tr>
+              <tr>
+                <td>Cas de test 9</td>
+              </tr>
+              <tr>
+                <td>Cas de test 10</td>
+              </tr>
+              <tr>
+                <td>Cas de test 11</td>
+              </tr>
+              <tr>
+                <td>Cas de test 12</td>
+              </tr>
+              <tr>
+                <td>Cas de test 13</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="9" class="grp">SC2</td>
+                <td rowspan="9" class="grp">
+                  Téléversement des pièces justificatives
+                </td>
+                <td>Cas de test 14</td>
+                <td rowspan="9" class="crit crit-critique grp">Critique</td>
+              </tr>
+              <tr>
+                <td>Cas de test 15</td>
+              </tr>
+              <tr>
+                <td>Cas de test 16</td>
+              </tr>
+              <tr>
+                <td>Cas de test 17</td>
+              </tr>
+              <tr>
+                <td>Cas de test 18</td>
+              </tr>
+              <tr>
+                <td>Cas de test 19</td>
+              </tr>
+              <tr>
+                <td>Cas de test 20</td>
+              </tr>
+              <tr>
+                <td>Cas de test 21</td>
+              </tr>
+              <tr>
+                <td>Cas de test 22</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="5" class="grp">SC3</td>
+                <td rowspan="5" class="grp">Authentification double facteur</td>
+                <td>Cas de test 23</td>
+                <td rowspan="5" class="crit crit-critique grp">Critique</td>
+              </tr>
+              <tr>
+                <td>Cas de test 24</td>
+              </tr>
+              <tr>
+                <td>Cas de test 25</td>
+              </tr>
+              <tr>
+                <td>Cas de test 26</td>
+              </tr>
+              <tr>
+                <td>Cas de test 27</td>
+              </tr>
+              <tr class="start">
+                <td rowspan="5" class="grp">SC4</td>
+                <td rowspan="5" class="grp">Authentification biométrique</td>
+                <td>Cas de test 28</td>
+                <td rowspan="5" class="crit crit-critique grp">Critique</td>
+              </tr>
+              <tr>
+                <td>Cas de test 29</td>
+              </tr>
+              <tr>
+                <td>Cas de test 30</td>
+              </tr>
+              <tr>
+                <td>Cas de test 31</td>
+              </tr>
+              <tr>
+                <td>Cas de test 32</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="sheet" id="s3">
+        <h2>Scénarios sprint 3</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th scope="col">Identifiant du scénario</th>
+                <th scope="col">Nom du scénario</th>
+                <th scope="col">Cas de tests associés</th>
+                <th scope="col">Criticité</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="start">
+                <td rowspan="5" class="grp">SC5</td>
+                <td rowspan="5" class="grp">Interconnexions bancaires</td>
+                <td>Cas de test 33</td>
+                <td rowspan="5" class="crit crit-critique grp">Critique</td>
+              </tr>
+              <tr>
+                <td>Cas de test 34</td>
+              </tr>
+              <tr>
+                <td>Cas de test 35</td>
+              </tr>
+              <tr>
+                <td>Cas de test 36</td>
+              </tr>
+              <tr>
+                <td>Cas de test 37</td>
+              </tr>
+              <tr>
+                <td>SC6</td>
+                <td>IHM Tableau de bord</td>
+                <td>Cas de test 38</td>
+                <td class="crit crit-critique">Critique</td>
+              </tr>
+              <tr>
+                <td>SC7</td>
+                <td>Téléchargement des relevés de compte</td>
+                <td>Cas de test 39</td>
+                <td class="crit crit-majeure">Majeure</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="sheet" id="s4">
+        <h2>Scénarios sprint 4</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th scope="col">Identifiant du scénario</th>
+                <th scope="col">Nom du scénario</th>
+                <th scope="col">Cas de tests associés</th>
+                <th scope="col">Criticité</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>SC8</td>
+                <td>Affichage des transactions par banque</td>
+                <td>Cas de test 40</td>
+                <td class="crit crit-critique">Critique</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="sheet" id="s5">
+        <h2>Scénarios sprint 5</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th scope="col">Identifiant du scénario</th>
+                <th scope="col">Nom du scénario</th>
+                <th scope="col">Cas de tests associés</th>
+                <th scope="col">Criticité</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>SC9</td>
+                <td>Affichage du graphique du suivi de consommation</td>
+                <td>Cas de test 41</td>
+                <td class="crit crit-majeure">Majeure</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="sheet" id="s6">
+        <h2>Scénarios sprint 6</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th scope="col">Identifiant du scénario</th>
+                <th scope="col">Nom du scénario</th>
+                <th scope="col">Cas de tests associés</th>
+                <th scope="col">Criticité</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>SC10</td>
+                <td>Assistant virtuel</td>
+                <td>Cas de test 42</td>
+                <td class="crit crit-mineure">Mineure</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+    <script src="../config.js"></script>
+    <script src="../main.js"></script>
+  </body>
+</html>
