@@ -90,7 +90,6 @@ def page(key, meta, sheets):
 {secs}
 <p class="preview-foot">Aperçu en lecture seule généré à partir du fichier xlsx ; le fichier à télécharger reste la version de référence.</p>
 </div>
-<script src="../config.js"></script><script src="../main.js"></script>
 </body></html>"""
 
 for key, meta in DOCS.items():

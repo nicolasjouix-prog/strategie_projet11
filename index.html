@@ -6,52 +6,111 @@
     <title>Stratégie de test | Portfolio</title>
     <meta
       name="description"
-      content="Projet de formation en test logiciel : revue d'exigences, stratégie de test et cahier de recette d'une application de gestion financière."
+      content="Projet de formation en test logiciel : revue d'exigences, stratégie de test et cahier de recette."
     />
-    <meta property="og:title" content="Stratégie de test" />
-    <meta
-      property="og:description"
-      content="Revue d'exigences, stratégie de test et cahier de recette : le détail d'un projet de formation en test logiciel."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="color-scheme" content="light dark" />
-    <link rel="icon" type="images/png" href="images/logo.png" />
+    <link rel="icon" href="images/logo.png" />
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
-    <a class="skip" href="#contenu">Aller au contenu</a>
-    <div id="app">
+    <!-- ===== En-tête ===== -->
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="#top">
+          <img id="logo" class="logo" src="" alt="" />
+          <span id="nom"></span>
+        </a>
+        <nav class="nav">
+          <a href="#contexte">Contexte</a>
+          <a href="#realisations">Réalisations</a>
+          <a href="#livrables">Livrables</a>
+          <a href="#outils" class="opt">Outils</a>
+          <a href="#" id="lien-portfolio" class="opt">Portfolio ↗</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
       <noscript>
-        <main class="wrap" style="padding: 3rem 0">
-          <h1>Stratégie de test</h1>
-          <p>
-            Projet de formation en test logiciel. JavaScript est nécessaire pour
-            afficher la page complète ; les documents restent accessibles :
-          </p>
-          <ul>
-            <li>
-              <a href="apercu/revue.html">Revue d'exigences</a> (<a
-                href="documents/revue-dexigence-p11.xlsx"
-                >xlsx</a
-              >)
-            </li>
-            <li>
-              <a href="documents/strategie-de-test-p11.pdf"
-                >Stratégie de test</a
-              >
-              (<a href="documents/strategie-de-test-p11.docx">docx</a>)
-            </li>
-            <li>
-              <a href="apercu/cahier.html">Cahier de recette</a> (<a
-                href="documents/cahier-de-recette-p11.xlsx"
-                >xlsx</a
-              >)
-            </li>
-          </ul>
-        </main>
+        <p class="wrap">JavaScript est nécessaire pour afficher cette page.</p>
       </noscript>
-    </div>
-    <script src="config.js"></script>
+
+      <!-- ===== Présentation du projet ===== -->
+      <div class="hero wrap" id="top">
+        <p class="eyebrow" id="surtitre"></p>
+        <h1 id="titre"></h1>
+        <p class="lede" id="accroche"></p>
+        <p class="meta" id="meta"></p>
+        <ul class="facts" id="chiffres"></ul>
+        <div class="cta">
+          <a class="btn" href="#livrables">Consulter les livrables</a>
+          <a class="btn btn--ghost" href="#realisations">Ce que j'ai réalisé</a>
+        </div>
+      </div>
+
+      <!-- ===== Contexte ===== -->
+      <section id="contexte">
+        <div class="wrap">
+          <p class="label">01 · Contexte</p>
+          <h2 id="contexte-titre"></h2>
+          <p class="prose" id="contexte-texte"></p>
+          <ul class="rules" id="contraintes"></ul>
+        </div>
+      </section>
+
+      <!-- ===== Réalisations ===== -->
+      <section id="realisations">
+        <div class="wrap">
+          <p class="label">02 · Réalisations</p>
+          <h2>Ce que j'ai réalisé</h2>
+          <div id="liste-realisations"></div>
+        </div>
+      </section>
+
+      <!-- ===== Livrables ===== -->
+      <section id="livrables">
+        <div class="wrap">
+          <p class="label">03 · Livrables</p>
+          <h2>Consulter les documents</h2>
+          <ul class="docs" id="liste-documents"></ul>
+          <p class="docs-all">
+            <a id="lien-zip" href="#" download
+              >Télécharger tous les documents (zip)</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== Méthodes et outils ===== -->
+      <section id="outils">
+        <div class="wrap">
+          <p class="label">04 · Méthodes et outils</p>
+          <h2>Compétences mobilisées</h2>
+          <div class="cols">
+            <div>
+              <h3>Méthodes</h3>
+              <ul class="chips" id="competences"></ul>
+            </div>
+            <div>
+              <h3>Outils</h3>
+              <ul class="chips" id="liste-outils"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Pied de page ===== -->
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="row">
+          <span id="pied-nom"></span>
+          <div class="links" id="liens"></div>
+        </div>
+        <p class="note" id="note"></p>
+      </div>
+    </footer>
+
     <script src="main.js"></script>
   </body>
 </html>
